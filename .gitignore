@@ -1,0 +1,49 @@
+# Ambiente virtual gerenciado pelo uv
+.venv/
+.venv-linux/
+
+# Cache do uv
+.uv/
+
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Distribuição e empacotamento
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Cobertura de testes
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Cache do pytest
+.pytest_cache/
+
+# Cache do ruff
+.ruff_cache/
+
+# Arquivos gerados pelo projeto
+lista.txt
+*.wordlist
+
+# IDEs e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
