@@ -134,11 +134,11 @@ Exemplo das primeiras entradas:
 ──────────────────────────────────────────────────────────
   Palavras       Espaço de busca  Entropia  Avaliação
 ──────────────────────────────────────────────────────────
-         1          7.78×10^3     12.92b  fraco ✗
-         2          6.05×10^7     25.85b  fraco ✗
-         3          4.71×10^11    38.77b  fraco ✗
-         4          3.66×10^15    51.70b  fraco ✗
-         5          2.84×10^19    64.62b  aceitável
+         1          7.78x10^3     12.92b  fraco x
+         2          6.05x10^7     25.85b  fraco x
+         3          4.71x10^11    38.77b  fraco x
+         4          3.66x10^15    51.70b  fraco x
+         5          2.84x10^19    64.62b  aceitável
 ──────────────────────────────────────────────────────────
   bits/palavra = log₂(7,776) = 12.9248 b
 ──────────────────────────────────────────────────────────
@@ -169,10 +169,10 @@ Reinhold), não recomendações normativas do NIST.
 
 | Faixa | Avaliação |
 |-------|-----------|
-| < 60 bits | Fraco — inadequado para uso moderno |
-| 60 – 80 bits | Aceitável — uso pessoal de baixo risco |
-| 80 – 100 bits | Forte — recomendado pelo NIST SP 800-63B |
-| > 100 bits | Excelente — resistente a ataques futuros |
+| < 60 bits | Fraco - inadequado para uso moderno |
+| 60 - 80 bits | Aceitável - uso pessoal de baixo risco |
+| 80 - 100 bits | Forte - recomendado pelo NIST SP 800-63B |
+| > 100 bits | Excelente - resistente a ataques futuros |
 
 Para atingir 80 bits com a lista padrão, são necessárias **7 palavras** (~90,5 b). Com 6 palavras chega-se a ~77,5 b,
 razoável para uso cotidiano. O EFF recomenda passphrases de pelo menos 6 palavras para contas de alto valor.
